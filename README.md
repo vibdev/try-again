@@ -10,3 +10,4 @@ with every script variable rewound to before the try; a second throw falls throu
 catch/finally as written. Host calls aren't undone, and a host fn still running when a
 try starts or throws needs `idempotent: true`.
 ```
+<sub>library(?) for https://psychoscript.com</sub>
