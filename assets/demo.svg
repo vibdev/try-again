@@ -84,6 +84,8 @@
   .amber { animation: amber 18s infinite; }
   .swirl { animation: swirl 40s linear infinite; }
   @keyframes swirl { to { transform: rotate(-360deg); } }
+  .sunny { opacity: 0; animation: sunny 12s ease-in-out infinite; }
+  @keyframes sunny { 0%, 100% { opacity: 0; } 40%, 60% { opacity: .45; } }
   .cursor { animation: blink 1.05s steps(1) infinite; }
   @keyframes blink { 50% { opacity: 0; } }
 
@@ -162,8 +164,9 @@
 <g clip-path="url(#printclip)"><g transform="translate(585 181)"><g class="swirl"><rect x="-95.0" y="-95.0" width="190.0" height="190.0" transform="rotate(0)" fill="#3b3f48"/><rect x="-81.7" y="-81.7" width="163.4" height="163.4" transform="rotate(9)" fill="#1e2129"/><rect x="-70.3" y="-70.3" width="140.5" height="140.5" transform="rotate(18)" fill="#3b3f48"/><rect x="-60.4" y="-60.4" width="120.9" height="120.9" transform="rotate(27)" fill="#1e2129"/><rect x="-52.0" y="-52.0" width="103.9" height="103.9" transform="rotate(36)" fill="#3b3f48"/><rect x="-44.7" y="-44.7" width="89.4" height="89.4" transform="rotate(45)" fill="#1e2129"/><rect x="-38.4" y="-38.4" width="76.9" height="76.9" transform="rotate(54)" fill="#3b3f48"/><rect x="-33.1" y="-33.1" width="66.1" height="66.1" transform="rotate(63)" fill="#1e2129"/><rect x="-28.4" y="-28.4" width="56.9" height="56.9" transform="rotate(72)" fill="#3b3f48"/><rect x="-24.4" y="-24.4" width="48.9" height="48.9" transform="rotate(81)" fill="#1e2129"/><rect x="-21.0" y="-21.0" width="42.0" height="42.0" transform="rotate(90)" fill="#3b3f48"/><rect x="-18.1" y="-18.1" width="36.2" height="36.2" transform="rotate(99)" fill="#1e2129"/><rect x="-15.5" y="-15.5" width="31.1" height="31.1" transform="rotate(108)" fill="#3b3f48"/><rect x="-13.4" y="-13.4" width="26.7" height="26.7" transform="rotate(117)" fill="#1e2129"/><rect x="-11.5" y="-11.5" width="23.0" height="23.0" transform="rotate(126)" fill="#3b3f48"/><rect x="-9.9" y="-9.9" width="19.8" height="19.8" transform="rotate(135)" fill="#1e2129"/><rect x="-8.5" y="-8.5" width="17.0" height="17.0" transform="rotate(144)" fill="#3b3f48"/><rect x="-7.3" y="-7.3" width="14.6" height="14.6" transform="rotate(153)" fill="#1e2129"/><rect x="-6.3" y="-6.3" width="12.6" height="12.6" transform="rotate(162)" fill="#3b3f48"/><rect x="-5.4" y="-5.4" width="10.8" height="10.8" transform="rotate(171)" fill="#1e2129"/><rect x="-4.7" y="-4.7" width="9.3" height="9.3" transform="rotate(180)" fill="#3b3f48"/><rect x="-4.0" y="-4.0" width="8.0" height="8.0" transform="rotate(189)" fill="#1e2129"/></g></g></g>
 <g transform="translate(585 181)">
   <circle r="27" fill="url(#face)" stroke="#0b0c0f" stroke-width="2.6"/>
+  <circle class="sunny" r="25.7" fill="#e3bb3a"/>
   <circle cx="-8" cy="-5" r="2.3" fill="#0b0c0f"/><circle cx="8" cy="-5" r="2.3" fill="#0b0c0f"/>
-  <path d="M-8 6 Q0 13 8 6" fill="none" stroke="#0b0c0f" stroke-width="2.3" stroke-linecap="round"/>
+  <path d="M-11 5 Q0 18 11 5" fill="none" stroke="#0b0c0f" stroke-width="2.4" stroke-linecap="round"/>
 </g>
 
 <!-- monitor light on the wall -->
