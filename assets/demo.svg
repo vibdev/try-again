@@ -11,6 +11,7 @@
   <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9db8ff" stop-opacity=".07"/><stop offset="1" stop-color="#9db8ff" stop-opacity="0"/></linearGradient>
   <linearGradient id="glare" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".035"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/></linearGradient>
   <linearGradient id="mug" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2a2f3a"/><stop offset=".25" stop-color="#5d6a86"/><stop offset="1" stop-color="#1d2129"/></linearGradient>
+  <radialGradient id="face" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#8a8e96"/><stop offset="1" stop-color="#55595f"/></radialGradient>
   <clipPath id="win"><rect x="72" y="92" width="246" height="296"/></clipPath>
   <clipPath id="screen"><rect x="742" y="140" width="436" height="268" rx="3"/></clipPath>
   <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7"/></filter>
@@ -81,6 +82,8 @@
   .hl1 { animation: hl1 18s infinite; } .hl2 { animation: hl2 18s infinite; }
   .sw1 { animation: sw1 18s infinite; } .sw2 { animation: sw2 18s infinite; }
   .amber { animation: amber 18s infinite; }
+  .swirl { animation: swirl 40s linear infinite; }
+  @keyframes swirl { to { transform: rotate(-360deg); } }
   .cursor { animation: blink 1.05s steps(1) infinite; }
   @keyframes blink { 50% { opacity: 0; } }
 
@@ -111,7 +114,7 @@
   @keyframes grain { 0% { transform: translate(0, 0); } 25% { transform: translate(-17px, 9px); } 50% { transform: translate(11px, -13px); } 75% { transform: translate(-6px, -19px); } }
 
   @media (prefers-reduced-motion: reduce) {
-    *, .typer, .cloud, .grain, .breathe, .nod, .tap { animation: none !important; }
+    *, .typer, .cloud, .grain, .swirl, .breathe, .nod, .tap { animation: none !important; }
     [class^="l"] { opacity: 1 !important; transform: none !important; }
     .typer { transform: translateX(112px) !important; }
   }
@@ -155,9 +158,13 @@
 
 <!-- a print on the wall -->
 <rect x="520" y="96" width="130" height="170" fill="#1b1f28" stroke="#2a303d" stroke-width="4"/>
-<rect x="534" y="110" width="102" height="142" fill="#20252f"/>
-<path d="M540 230 C570 200 590 240 630 150" fill="none" stroke="#3b4458" stroke-width="2"/>
-<circle cx="602" cy="148" r="14" fill="#2d3445"/>
+<clipPath id="printclip"><rect x="534" y="110" width="102" height="142"/></clipPath>
+<g clip-path="url(#printclip)"><g transform="translate(585 181)"><g class="swirl"><rect x="-95.0" y="-95.0" width="190.0" height="190.0" transform="rotate(0)" fill="#3b3f48"/><rect x="-81.7" y="-81.7" width="163.4" height="163.4" transform="rotate(9)" fill="#1e2129"/><rect x="-70.3" y="-70.3" width="140.5" height="140.5" transform="rotate(18)" fill="#3b3f48"/><rect x="-60.4" y="-60.4" width="120.9" height="120.9" transform="rotate(27)" fill="#1e2129"/><rect x="-52.0" y="-52.0" width="103.9" height="103.9" transform="rotate(36)" fill="#3b3f48"/><rect x="-44.7" y="-44.7" width="89.4" height="89.4" transform="rotate(45)" fill="#1e2129"/><rect x="-38.4" y="-38.4" width="76.9" height="76.9" transform="rotate(54)" fill="#3b3f48"/><rect x="-33.1" y="-33.1" width="66.1" height="66.1" transform="rotate(63)" fill="#1e2129"/><rect x="-28.4" y="-28.4" width="56.9" height="56.9" transform="rotate(72)" fill="#3b3f48"/><rect x="-24.4" y="-24.4" width="48.9" height="48.9" transform="rotate(81)" fill="#1e2129"/><rect x="-21.0" y="-21.0" width="42.0" height="42.0" transform="rotate(90)" fill="#3b3f48"/><rect x="-18.1" y="-18.1" width="36.2" height="36.2" transform="rotate(99)" fill="#1e2129"/><rect x="-15.5" y="-15.5" width="31.1" height="31.1" transform="rotate(108)" fill="#3b3f48"/><rect x="-13.4" y="-13.4" width="26.7" height="26.7" transform="rotate(117)" fill="#1e2129"/><rect x="-11.5" y="-11.5" width="23.0" height="23.0" transform="rotate(126)" fill="#3b3f48"/><rect x="-9.9" y="-9.9" width="19.8" height="19.8" transform="rotate(135)" fill="#1e2129"/><rect x="-8.5" y="-8.5" width="17.0" height="17.0" transform="rotate(144)" fill="#3b3f48"/><rect x="-7.3" y="-7.3" width="14.6" height="14.6" transform="rotate(153)" fill="#1e2129"/><rect x="-6.3" y="-6.3" width="12.6" height="12.6" transform="rotate(162)" fill="#3b3f48"/><rect x="-5.4" y="-5.4" width="10.8" height="10.8" transform="rotate(171)" fill="#1e2129"/><rect x="-4.7" y="-4.7" width="9.3" height="9.3" transform="rotate(180)" fill="#3b3f48"/><rect x="-4.0" y="-4.0" width="8.0" height="8.0" transform="rotate(189)" fill="#1e2129"/></g></g></g>
+<g transform="translate(585 181)">
+  <circle r="27" fill="url(#face)" stroke="#0b0c0f" stroke-width="2.6"/>
+  <circle cx="-8" cy="-5" r="2.3" fill="#0b0c0f"/><circle cx="8" cy="-5" r="2.3" fill="#0b0c0f"/>
+  <path d="M-8 6 Q0 13 8 6" fill="none" stroke="#0b0c0f" stroke-width="2.3" stroke-linecap="round"/>
+</g>
 
 <!-- monitor light on the wall -->
 <g class="flicker">
