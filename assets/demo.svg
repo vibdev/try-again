@@ -1,0 +1,256 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Someone leans back in a chair with headphones on, feet on the desk, while their terminal shows try blocks failing, rewinding, and passing on their own.">
+<title>try-again</title>
+<defs>
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#161a22"/><stop offset="1" stop-color="#0c0e13"/></linearGradient>
+  <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e1015"/><stop offset="1" stop-color="#07080b"/></linearGradient>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121a2b"/><stop offset=".7" stop-color="#28324a"/><stop offset="1" stop-color="#4a4658"/></linearGradient>
+  <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#5b8cff" stop-opacity=".22"/><stop offset=".55" stop-color="#5b8cff" stop-opacity=".07"/><stop offset="1" stop-color="#5b8cff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="amberglow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffb347" stop-opacity=".16"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient>
+  <radialGradient id="deskglow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#8fb0ff" stop-opacity=".16"/><stop offset="1" stop-color="#8fb0ff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="vignette" cx=".55" cy=".48" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".7"/></radialGradient>
+  <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9db8ff" stop-opacity=".07"/><stop offset="1" stop-color="#9db8ff" stop-opacity="0"/></linearGradient>
+  <linearGradient id="glare" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".035"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <linearGradient id="mug" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2a2f3a"/><stop offset=".25" stop-color="#5d6a86"/><stop offset="1" stop-color="#1d2129"/></linearGradient>
+  <clipPath id="win"><rect x="72" y="92" width="246" height="296"/></clipPath>
+  <clipPath id="screen"><rect x="742" y="140" width="436" height="268" rx="3"/></clipPath>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7"/></filter>
+  <filter id="blur2"><feGaussianBlur stdDeviation="1.6"/></filter>
+  <filter id="textglow" x="-5%" y="-20%" width="110%" height="140%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+
+  <!-- The person, facing right, leaning back. Drawn twice: once in the screen's light, once dark and shifted, so a rim of light stays on every edge that faces the monitor. -->
+  <g id="farlimbs" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M394 306 L342 200 L386 236" fill="none" stroke-width="24"/>
+    <path d="M440 434 L566 420" fill="none" stroke-width="40"/>
+    <path d="M566 420 L674 452" fill="none" stroke-width="28"/>
+    <path d="M664 452 Q664 471 678 471 Q694 470 706 448 Q714 434 707 428 Q697 426 688 440 L682 444 Z"/>
+  </g>
+  <g id="legs" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M452 428 L580 402" fill="none" stroke-width="44"/>
+    <path d="M580 402 L692 446" fill="none" stroke-width="30"/>
+  </g>
+  <g id="foot"><path d="M680 444 Q680 471 696 471 Q713 469 726 446 Q734 431 726 425 Q714 422 704 437 L698 441 Z"/></g>
+  <g id="torso" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M380 300 Q400 290 426 300 Q456 352 472 440 L412 448 Q382 380 368 318 Z"/>
+    <ellipse cx="380" cy="300" rx="18" ry="11"/>
+    <path d="M400 312 L322 222 L370 250" fill="none" stroke-width="26"/>
+    <path d="M454 362 Q470 392 474 430" fill="none" stroke-width="8"/>
+  </g>
+  <g id="head">
+    <path d="M382 274 L405 276 L412 302 L384 306 Z"/>
+    <path d="M366 246 Q362 222 384 214 Q404 208 416 222 Q421 232 420 244 Q426 252 428 259 Q426 262 421 263 Q423 268 420 270 Q422 274 418 276 Q416 284 404 286 Q384 288 372 276 Q364 264 366 246 Z"/>
+    <path d="M370 226 Q382 206 408 212 Q396 208 384 214 Q372 220 370 226 Z"/>
+    <path d="M371 244 Q372 214 400 210 Q422 210 424 232" fill="none" stroke-width="5.5"/>
+    <ellipse cx="383" cy="254" rx="10" ry="14" transform="rotate(-10 383 254)"/>
+  </g>
+</defs>
+
+<style>
+  text { font: 500 13px ui-monospace, "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace; white-space: pre; }
+  .title { font-size: 11px; fill: #6e7681; }
+@keyframes l0{0%,1.11%{opacity:0;transform:translateY(3px)}1.81%,95.5%{opacity:1;transform:none}97.5%,100%{opacity:0}}
+.l0{animation:l0 18s infinite}
+@keyframes l1{0%,10.56%{opacity:0;transform:translateY(3px)}11.26%,95.5%{opacity:1;transform:none}97.5%,100%{opacity:0}}
+.l1{animation:l1 18s infinite}
+@keyframes l2{0%,17.22%{opacity:0;transform:translateY(3px)}17.92%,95.5%{opacity:1;transform:none}97.5%,100%{opacity:0}}
+.l2{animation:l2 18s infinite}
+@keyframes l3{0%,24.44%{opacity:0;transform:translateY(3px)}25.14%,95.5%{opacity:1;transform:none}97.5%,100%{opacity:0}}
+.l3{animation:l3 18s infinite}
+@keyframes l4{0%,31.11%{opacity:0;transform:translateY(3px)}31.81%,95.5%{opacity:1;transform:none}97.5%,100%{opacity:0}}
+.l4{animation:l4 18s infinite}
+@keyframes l5{0%,36.67%{opacity:0;transform:translateY(3px)}37.37%,95.5%{opacity:1;transform:none}97.5%,100%{opacity:0}}
+.l5{animation:l5 18s infinite}
+@keyframes l6{0%,43.33%{opacity:0;transform:translateY(3px)}44.03%,95.5%{opacity:1;transform:none}97.5%,100%{opacity:0}}
+.l6{animation:l6 18s infinite}
+@keyframes l7{0%,50%{opacity:0;transform:translateY(3px)}50.70%,95.5%{opacity:1;transform:none}97.5%,100%{opacity:0}}
+.l7{animation:l7 18s infinite}
+@keyframes l8{0%,57.22%{opacity:0;transform:translateY(3px)}57.92%,95.5%{opacity:1;transform:none}97.5%,100%{opacity:0}}
+.l8{animation:l8 18s infinite}
+@keyframes l9{0%,64.44%{opacity:0;transform:translateY(3px)}65.14%,95.5%{opacity:1;transform:none}97.5%,100%{opacity:0}}
+.l9{animation:l9 18s infinite}
+@keyframes l10{0%,68.89%{opacity:0;transform:translateY(3px)}69.59%,95.5%{opacity:1;transform:none}97.5%,100%{opacity:0}}
+.l10{animation:l10 18s infinite}
+@keyframes type{0%,2.5%{transform:translateX(0);animation-timing-function:steps(14,end)}8.33%,99%{transform:translateX(112px)}100%{transform:translateX(0)}}
+@keyframes hl1{0%,17.78%{opacity:0}18.61%{opacity:1}23.89%,100%{opacity:0}}
+@keyframes hl2{0%,50.56%{opacity:0}51.39%{opacity:1}56.67%,100%{opacity:0}}
+@keyframes amber{0%,17.22%{opacity:0}18.06%{opacity:1}23.33%,50%{opacity:0}50.83%{opacity:1}56.11%,100%{opacity:0}}
+@keyframes sw1{0%,17.5%{opacity:0;transform:translateY(218px)}17.78%{opacity:.9}19.44%{opacity:0;transform:translateY(197px)}100%{opacity:0}}
+@keyframes sw2{0%,50.28%{opacity:0;transform:translateY(323px)}50.56%{opacity:.9}52.22%{opacity:0;transform:translateY(302px)}100%{opacity:0}}
+
+  .typer { animation: type 18s infinite; }
+  .hl1 { animation: hl1 18s infinite; } .hl2 { animation: hl2 18s infinite; }
+  .sw1 { animation: sw1 18s infinite; } .sw2 { animation: sw2 18s infinite; }
+  .amber { animation: amber 18s infinite; }
+  .cursor { animation: blink 1.05s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+
+  .breathe { transform-origin: 440px 440px; animation: breathe 4.6s ease-in-out infinite; }
+  @keyframes breathe { 50% { transform: rotate(-0.9deg); } }
+  .nod { transform-origin: 396px 292px; animation: nod 1.25s ease-in-out infinite; }
+  @keyframes nod { 0%, 100% { transform: rotate(0); } 35% { transform: rotate(4deg); } }
+  .tap { transform-origin: 692px 470px; animation: tap 1.25s ease-in-out infinite; }
+  @keyframes tap { 0%, 100% { transform: rotate(0); } 35% { transform: rotate(-7deg); } }
+
+  .flicker { animation: flicker 7s ease-in-out infinite; }
+  @keyframes flicker { 0%, 100% { opacity: 1; } 40% { opacity: .9; } 43% { opacity: 1; } 70% { opacity: .95; } }
+
+  .steam path { fill: none; stroke: #c9d6ee; stroke-width: 3; stroke-linecap: round; opacity: 0; filter: url(#blur2); transform-box: fill-box; transform-origin: 50% 100%; animation: steam 4.5s ease-out infinite; }
+  .steam path:nth-child(2) { animation-delay: 1.5s; } .steam path:nth-child(3) { animation-delay: 3s; }
+  @keyframes steam { 0% { opacity: 0; transform: translateY(6px); } 25% { opacity: .28; } 100% { opacity: 0; transform: translateY(-34px) scaleX(1.3); } }
+
+  .cloud { filter: url(#soft); animation: drift 70s linear infinite; }
+  .cloud.b { animation-duration: 95s; animation-delay: -40s; }
+  @keyframes drift { from { transform: translateX(-160px); } to { transform: translateX(320px); } }
+  .tw { animation: tw 6s steps(1) infinite; } .tw.b { animation-delay: -2s; animation-duration: 9s; } .tw.c { animation-delay: -5s; animation-duration: 13s; }
+  @keyframes tw { 60% { opacity: 1; } 80% { opacity: .15; } }
+
+  .mote { fill: #dbe6ff; animation: mote 14s linear infinite; }
+  @keyframes mote { 0% { opacity: 0; transform: translate(0, 0); } 20% { opacity: .5; } 80% { opacity: .35; } 100% { opacity: 0; transform: translate(40px, -60px); } }
+
+  .grain { animation: grain .5s steps(1) infinite; }
+  @keyframes grain { 0% { transform: translate(0, 0); } 25% { transform: translate(-17px, 9px); } 50% { transform: translate(11px, -13px); } 75% { transform: translate(-6px, -19px); } }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, .typer, .cloud, .grain, .breathe, .nod, .tap { animation: none !important; }
+    [class^="l"] { opacity: 1 !important; transform: none !important; }
+    .typer { transform: translateX(112px) !important; }
+  }
+</style>
+
+<!-- room -->
+<rect width="1280" height="720" fill="url(#wall)"/>
+<rect y="640" width="1280" height="80" fill="url(#floor)"/>
+<rect y="634" width="1280" height="6" fill="#1a1e27"/>
+
+<!-- window: night sky, slow clouds, a city that keeps working -->
+<g clip-path="url(#win)">
+  <rect x="72" y="92" width="246" height="296" fill="url(#sky)"/>
+  <ellipse class="cloud" cx="150" cy="150" rx="70" ry="16" fill="#56607a" opacity=".35"/>
+  <ellipse class="cloud b" cx="120" cy="205" rx="90" ry="14" fill="#4a5470" opacity=".3"/>
+  <circle cx="268" cy="132" r="11" fill="#e8ecf4" opacity=".85"/>
+  <circle cx="268" cy="132" r="30" fill="#e8ecf4" opacity=".06"/>
+  <path d="M72 388 V300 h26 v-30 h22 v40 h18 v-62 h30 v54 h16 v-24 h28 v50 h20 v-80 h24 v70 h18 v-34 h22 V388 Z" fill="#0b0e15"/>
+  <g fill="#f3c97a">
+    <rect x="128" y="258" width="4" height="5" class="tw"/><rect x="146" y="268" width="4" height="5" opacity=".7"/>
+    <rect x="102" y="282" width="4" height="5" class="tw b"/><rect x="214" y="270" width="4" height="5" class="tw c"/>
+    <rect x="252" y="246" width="4" height="5"/><rect x="262" y="262" width="4" height="5" class="tw"/>
+    <rect x="252" y="290" width="4" height="5" opacity=".6"/><rect x="186" y="300" width="4" height="5" class="tw b"/>
+    <rect x="294" y="330" width="4" height="5"/><rect x="232" y="318" width="4" height="5" class="tw c"/>
+  </g>
+</g>
+<rect x="66" y="86" width="258" height="308" fill="none" stroke="#232834" stroke-width="10"/>
+<line x1="195" y1="92" x2="195" y2="388" stroke="#232834" stroke-width="6"/>
+<line x1="72" y1="240" x2="318" y2="240" stroke="#232834" stroke-width="6"/>
+<rect x="56" y="392" width="278" height="10" rx="2" fill="#1f2430"/>
+
+<!-- moonlight on the floor, with dust in it -->
+<path d="M96 402 H318 L520 720 H180 Z" fill="url(#beam)"/>
+<g>
+  <circle class="mote" cx="210" cy="520" r="1.3"/>
+  <circle class="mote" cx="250" cy="600" r="1" style="animation-delay:-4s"/>
+  <circle class="mote" cx="300" cy="470" r="1.1" style="animation-delay:-8s"/>
+  <circle class="mote" cx="340" cy="650" r="1.4" style="animation-delay:-11s"/>
+  <circle class="mote" cx="180" cy="440" r="1" style="animation-delay:-6s"/>
+</g>
+
+<!-- a print on the wall -->
+<rect x="520" y="96" width="130" height="170" fill="#1b1f28" stroke="#2a303d" stroke-width="4"/>
+<rect x="534" y="110" width="102" height="142" fill="#20252f"/>
+<path d="M540 230 C570 200 590 240 630 150" fill="none" stroke="#3b4458" stroke-width="2"/>
+<circle cx="602" cy="148" r="14" fill="#2d3445"/>
+
+<!-- monitor light on the wall -->
+<g class="flicker">
+  <ellipse cx="960" cy="290" rx="380" ry="260" fill="url(#glow)"/>
+  <ellipse cx="950" cy="474" rx="300" ry="26" fill="url(#deskglow)"/>
+</g>
+<ellipse class="amber" cx="960" cy="290" rx="340" ry="230" fill="url(#amberglow)"/>
+
+<!-- chair -->
+<g fill="#101218">
+  <path d="M332 300 Q346 278 372 286 L420 450 Q406 464 388 458 Z" stroke="#262c39" stroke-width="1.5"/>
+  <rect x="380" y="438" width="124" height="20" rx="9" stroke="#262c39" stroke-width="1.5"/>
+  <rect x="436" y="458" width="13" height="160" fill="#0c0e13"/>
+  <path d="M372 626 L442 612 L520 626" fill="none" stroke="#151820" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="372" cy="632" r="7"/><circle cx="520" cy="632" r="7"/><circle cx="444" cy="630" r="6"/>
+</g>
+
+<!-- far arm and far leg -->
+<use href="#farlimbs" fill="#33476b" stroke="#33476b"/>
+<use href="#farlimbs" fill="#0d0f14" stroke="#0d0f14" transform="translate(-2.4 .8)"/>
+
+<!-- desk -->
+<rect x="596" y="470" width="700" height="14" fill="#1b1e26"/>
+<rect x="596" y="469" width="700" height="2" fill="#3d4658"/>
+<rect x="596" y="484" width="700" height="16" fill="#12141a"/>
+<rect x="616" y="500" width="16" height="148" fill="#101217"/>
+
+<!-- near leg and foot (tapping) -->
+<use href="#legs" fill="#5b7fc4" stroke="#5b7fc4"/>
+<use href="#legs" fill="#14171e" stroke="#14171e" transform="translate(-2.4 .8)"/>
+<g class="tap">
+  <use href="#foot" fill="#5b7fc4"/>
+  <use href="#foot" fill="#14171e" transform="translate(-2.4 .8)"/>
+</g>
+
+<!-- upper body, breathing; head nodding to whatever is in the headphones -->
+<g class="breathe">
+  <g class="nod">
+    <use href="#head" fill="#6a8fd6" stroke="#6a8fd6"/>
+    <use href="#head" fill="#15181f" stroke="#15181f" transform="translate(-2.2 .5)"/>
+  </g>
+  <use href="#torso" fill="#5b7fc4" stroke="#5b7fc4"/>
+  <use href="#torso" fill="#171a22" stroke="#171a22" transform="translate(-2.2 .7)"/>
+</g>
+
+<!-- monitor -->
+<path d="M946 420 H974 L980 464 H940 Z" fill="#14171e"/>
+<rect x="890" y="462" width="140" height="8" rx="4" fill="#1a1d25"/>
+<rect x="730" y="128" width="460" height="292" rx="10" fill="#08090c" stroke="#232834" stroke-width="1.5"/>
+<g clip-path="url(#screen)">
+  <rect x="742" y="140" width="436" height="268" fill="#0d1117"/>
+  <rect x="742" y="140" width="436" height="24" fill="#151b23"/>
+  <circle cx="757" cy="152" r="4.5" fill="#3a3f4a"/><circle cx="772" cy="152" r="4.5" fill="#3a3f4a"/><circle cx="787" cy="152" r="4.5" fill="#3a3f4a"/>
+  <text class="title" x="960" y="156" text-anchor="middle">zsh — ~/agent</text>
+  <rect class="hl1" x="750" y="194" width="420" height="20" rx="3" fill="#d29922" opacity="0" fill-opacity=".16"/>
+  <rect class="hl2" x="750" y="299" width="420" height="20" rx="3" fill="#d29922" opacity="0" fill-opacity=".16"/>
+  <rect class="sw1" x="750" y="0" width="420" height="2" fill="#d29922" opacity="0"/>
+  <rect class="sw2" x="750" y="0" width="420" height="2" fill="#d29922" opacity="0"/>
+  <g filter="url(#textglow)">
+<text class="l0" x="760" y="188" xml:space="preserve"><tspan fill="#7ee2b8">~/agent</tspan><tspan fill="#6e7681"> $ </tspan><tspan fill="#c9d1d9">bun run job.js</tspan></text>
+<text class="l1" x="760" y="209" xml:space="preserve"><tspan fill="#6e7681">› </tspan><tspan fill="#79c0ff">try</tspan><tspan fill="#6e7681"> L3   </tspan><tspan fill="#c9d1d9">fetchQuote()</tspan></text>
+<text class="l2" x="760" y="230" xml:space="preserve"><tspan fill="#f85149">  ✗ </tspan><tspan fill="#c9d1d9">ECONNRESET   </tspan><tspan fill="#d29922">⟲ rewind → L3</tspan></text>
+<text class="l3" x="760" y="251" xml:space="preserve"><tspan fill="#3fb950">  ✓ </tspan><tspan fill="#c9d1d9">ok</tspan><tspan fill="#6e7681">                    212ms</tspan></text>
+<text class="l4" x="760" y="272" xml:space="preserve"><tspan fill="#6e7681">› </tspan><tspan fill="#79c0ff">try</tspan><tspan fill="#6e7681"> L9   </tspan><tspan fill="#c9d1d9">charge(order)</tspan></text>
+<text class="l5" x="760" y="293" xml:space="preserve"><tspan fill="#3fb950">  ✓ </tspan><tspan fill="#c9d1d9">ok</tspan><tspan fill="#6e7681">                     88ms</tspan></text>
+<text class="l6" x="760" y="314" xml:space="preserve"><tspan fill="#6e7681">› </tspan><tspan fill="#79c0ff">try</tspan><tspan fill="#6e7681"> L14  </tspan><tspan fill="#c9d1d9">sync(inventory)</tspan></text>
+<text class="l7" x="760" y="335" xml:space="preserve"><tspan fill="#f85149">  ✗ </tspan><tspan fill="#c9d1d9">503          </tspan><tspan fill="#d29922">⟲ rewind → L14</tspan></text>
+<text class="l8" x="760" y="356" xml:space="preserve"><tspan fill="#3fb950">  ✓ </tspan><tspan fill="#c9d1d9">ok</tspan><tspan fill="#6e7681">                    140ms</tspan></text>
+<text class="l9" x="760" y="377" xml:space="preserve"><tspan fill="#3fb950">✓ </tspan><tspan fill="#c9d1d9">done</tspan><tspan fill="#6e7681"> · 3 tries · 2 rewinds · 0 catches</tspan></text>
+<text class="l10" x="760" y="398" xml:space="preserve"><tspan fill="#7ee2b8">~/agent</tspan><tspan fill="#6e7681"> $ </tspan></text>
+  </g>
+  <rect class="typer" x="838" y="170" width="124" height="26" fill="#0d1117"/>
+  <g class="l10"><rect class="cursor" x="840" y="386" width="8" height="15" fill="#c9d1d9"/></g>
+  <rect x="742" y="140" width="436" height="268" fill="url(#glare)"/>
+</g>
+
+<!-- keyboard, mug -->
+<rect x="850" y="461" width="210" height="9" rx="2" fill="#191c24"/>
+<rect x="854" y="461" width="202" height="1.5" fill="#39414f"/>
+<g class="steam"><path d="M1124 430 q-6 -10 0 -20 q6 -10 0 -20"/><path d="M1132 432 q6 -10 0 -20 q-6 -10 0 -20"/><path d="M1128 428 q-5 -9 0 -18 q5 -9 0 -18"/></g>
+<rect x="1110" y="436" width="36" height="34" rx="4" fill="url(#mug)"/>
+<path d="M1146 444 q14 0 14 10 q0 10 -14 10" fill="none" stroke="#2a2f3a" stroke-width="5"/>
+<ellipse cx="1128" cy="437" rx="17" ry="3" fill="#1a1410"/>
+
+<!-- plant, far right -->
+<g fill="#0f1310">
+  <rect x="1210" y="560" width="54" height="76" rx="4" fill="#191b21"/>
+  <path d="M1236 560 Q1200 500 1176 470 Q1214 488 1236 548 Z"/>
+  <path d="M1238 560 Q1250 480 1290 440 Q1272 500 1244 556 Z"/>
+  <path d="M1234 560 Q1222 520 1214 450 Q1236 498 1240 556 Z"/>
+</g>
+
+<!-- vignette and film grain -->
+<rect width="1280" height="720" fill="url(#vignette)"/>
+<g opacity=".07" style="mix-blend-mode:overlay"><rect class="grain" x="-40" y="-40" width="1360" height="800" filter="url(#grain)"/></g>
+</svg>

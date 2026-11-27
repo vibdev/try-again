@@ -1,0 +1,32 @@
+{
+  "name": "ps-try-again",
+  "version": "0.1.0",
+  "description": "Every try/catch in a psychoscript program gets one rewind: on the first throw, the run goes back to just before the try, with every local restored, and runs the block again.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "bun test"
+  },
+  "dependencies": {
+    "acorn": "^8.15.0"
+  },
+  "peerDependencies": {
+    "psychoscript": ">=0.3.0"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "psychoscript": "0.3.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vibdev/try-again.git"
+  }
+}
