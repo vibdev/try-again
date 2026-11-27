@@ -1,6 +1,6 @@
 {
   "name": "ps-try-again",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Every try/catch in a psychoscript program gets one rewind: on the first throw, the run goes back to just before the try, with every local restored, and runs the block again.",
   "type": "module",
   "exports": {
